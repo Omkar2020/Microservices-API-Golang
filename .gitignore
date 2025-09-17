@@ -1,0 +1,23 @@
+# Binaries
+/bin/
+/build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Vendor
+/vendor/
+
+# Test & coverage
+*.out
+coverage.out
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+
+# Env
+.env
